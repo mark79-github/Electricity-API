@@ -1,5 +1,5 @@
 plugins {
-    id 'war'
+    id 'java'
     id 'jacoco'
     id 'org.springframework.boot' version '4.2.0'
     id 'io.spring.dependency-management' version '1.1.7'
@@ -86,12 +86,8 @@ tasks.withType(JavaExec).configureEach {
     jvmArgs += ["-Xshare:off"]
 }
 
-tasks.named('bootWar') {
-    archiveFileName = 'electricity-api.war'
-}
-
-tasks.named('war') {
-    enabled = false
+tasks.named('bootJar') {
+    archiveFileName = 'electricity-api.jar'
 }
 
 rewrite {
