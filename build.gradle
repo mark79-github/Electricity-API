@@ -86,8 +86,12 @@ tasks.withType(JavaExec).configureEach {
     jvmArgs += ["-Xshare:off"]
 }
 
-tasks.named('war') {
+tasks.named('bootWar') {
     archiveFileName = 'electricity-api.war'
+}
+
+tasks.named('war') {
+    enabled = false
 }
 
 rewrite {
