@@ -1,1 +1,1 @@
-web: java -Dserver.port=$PORT -jar build/libs/electricity-api.war
+web: java -Dserver.port=$PORT -jar build/libs/electricity-api.jar
