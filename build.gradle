@@ -31,8 +31,7 @@ dependencies {
 group = 'com.martinbg'
 version = '0.0.2'
 description = 'Electricity-API'
-java.sourceCompatibility = JavaVersion.VERSION_25
-java.targetCompatibility = JavaVersion.VERSION_25
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 test {
     useJUnitPlatform()
